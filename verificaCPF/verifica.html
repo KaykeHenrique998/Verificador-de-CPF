@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="verifica.js"></script>
+      
+</head>
+<style>
+
+    body{
+    background-color: #242020; 
+    font-family: Tahoma, Verdana, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    color: #333; 
+    display: block;
+    margin: 8px;
+}
+
+
+    
+    .caixinha_1{
+    max-width: 1000px;
+    margin: 20px auto;
+    background: #ffffffff;
+    border-radius: 44px;
+    }
+
+    header {
+    display: flex;
+    background: linear-gradient(to bottom, #a1b62c, #000000);
+    color: white;
+    border-radius: px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3), inset 0 5px 10px rgba(255, 255, 255, 0.5);
+    position: relative;
+    padding: 15px;
+    }
+
+    .perfil1 {
+    display: block;
+    padding: 20px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    }
+
+    .logo-titulo{
+        display: flex;
+        align-items: center;
+        gap: 15; /*espaço entre imagem e texto*/
+    }
+    .logo-titulo h1{
+        margin: 0;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+</style>
+
+
+
+
+<body>
+    <div class="caixinha_1">
+        <header>
+            <div class="logo-titulo">
+                <img src="happy.png" alt="erro" height="50px" width="50px">
+                <h1>Verificador de CPF</h1>
+            </div>
+        </header>
+
+
+    
+    <main class="perfil1">
+    <label for=""></label><input type="text" id="cpf" placeholder="Digite o seu cpf">
+    <button onclick="validarCPF()">Verificar</button>
+    <p id="resultado"></p>
+    
+    </main>
+    </div>
+</body>
+</html>
